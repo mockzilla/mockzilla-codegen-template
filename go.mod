@@ -6,8 +6,8 @@ require (
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/joho/godotenv v1.5.1
 	github.com/lmittmann/tint v1.1.3
-	github.com/mockzilla/mockzilla-codegen v1.0.2
-	github.com/mockzilla/mockzilla/v2 v2.14.0
+	github.com/mockzilla/mockzilla-codegen v1.1.0
+	github.com/mockzilla/mockzilla/v2 v2.14.1
 )
 
 require (
