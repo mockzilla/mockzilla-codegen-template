@@ -7,7 +7,7 @@ require (
 	github.com/joho/godotenv v1.5.1
 	github.com/lmittmann/tint v1.1.3
 	github.com/mockzilla/mockzilla-codegen v1.1.1
-	github.com/mockzilla/mockzilla/v2 v2.17.0
+	github.com/mockzilla/mockzilla/v2 v2.18.0
 )
 
 require (
